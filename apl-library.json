@@ -1,0 +1,20 @@
+{
+  "name": "accelerator_toolbox",
+  "package": "accelerator-toolbox",
+  "version": "1.0.0",
+  "title": "مكتبة accelerator_toolbox — مكتبة at للغة APL للغة APL",
+  "description": "مكتبة at للغة APL. كلمات عربية للغة APL تلف حزمة at.",
+  "entry": "accelerator_toolbox_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "accelerator-toolbox"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "accelerator_toolbox"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-accelerator_toolbox"
+}
